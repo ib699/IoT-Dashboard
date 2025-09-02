@@ -1,0 +1,5 @@
+{
+  "name": "Copy of IoT Network Dashboard",
+  "description": "A visually appealing IoT dashboard that displays network nodes and their connected devices with real-time status updates. Built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
